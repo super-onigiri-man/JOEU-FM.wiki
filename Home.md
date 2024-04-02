@@ -2,6 +2,8 @@
 
 ここでは、ソフトウェア版「FM Besthit Automatic Create Sysytem」の導入方法を説明します。
 
+ただ、このシステムを別PCにお引越しする場合は必ずご連絡ください
+
 ## 1.必要ファイルのダウンロード
 [こちら](https://github.com/super-onigiri-man/JOEU-FM/archive/refs/heads/main.zip)からファイルをダウンロードしてください
 
@@ -10,7 +12,7 @@
 
 その後、ダウンロードしてきたファイルを開き、「dist」と「build」を先程作ったファイルに入れます。
 
-## 動作に必要なファイルを配置する
+## 3.動作に必要なファイルを配置する
 distを開くとHome.exeがあります。
 
 「grc.xlsx」,「ベストヒットランキングフォーマット.xlsx」,「楽曲データ.csv」を配置してください
