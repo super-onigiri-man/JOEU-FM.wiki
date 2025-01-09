@@ -21,17 +21,13 @@ distを開くとHome.exeがあります。
 
 FM Besthit Automatic Create System/
 
-　├ build/
+ ├ Rank_BackUp/
 
-　├ dist/
+ ├ grc.xlsx
 
-　 　├ Rank_BackUp/
+ ├ ベストヒットランキングフォーマット.xlsx
 
- 　　├ grc.xlsx
-
- 　　├ ベストヒットランキングフォーマット.xlsx
-
- 　　└ 楽曲データ.csv
+ └ 楽曲データ.csv
 
 
 という配置になります
